@@ -1,0 +1,54 @@
+
+---
+
+# .gitignore
+
+```gitignore
+# ===== Виртуальное окружение =====
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ===== Данные проекта (не коммитим) =====
+# Excel-файлы
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+!~$*.xlsx          # (на случай, если понадобится шаблон — раскомментируйте строку ниже)
+# !template.xlsx   # ← если нужен пример шаблона в репозитории
+
+# JSON-выгрузки
+*.json
+# !example.json    # ← если нужен пример структуры в репозитории
+
+# Текстовые отчёты
+*.txt
+# !requirements.txt  # requirements.txt НЕ игнорируем — он нужен проекту
+
+# ===== ОС и редакторы =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# ===== Логи =====
+*.log
